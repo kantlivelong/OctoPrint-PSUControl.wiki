@@ -1,6 +1,5 @@
 _This is a work in progress._
 
-# Settings
 ### General
 ##### GPIO Mode
 GPIO pins can be specified by either *BOARD* or *BCM*. See [What is the difference between BOARD and BCM for GPIO pin numbering?](https://raspberrypi.stackexchange.com/a/12967)
