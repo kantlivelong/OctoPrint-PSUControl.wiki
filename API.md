@@ -1,16 +1,16 @@
 PSUControl uses the OctoPrint [SimpleAPIPlugin](http://docs.octoprint.org/en/master/plugins/mixins.html#simpleapiplugin) for API.
 
 ## Available API Commands
-#### turnPSUOn
+**turnPSUOn**  
 Turn the power supply on.  
 
-#### turnPSUOff
+**turnPSUOff**  
 Turn the power supply off.
 
-#### togglePSU
+**togglePSU**  
 Toggle the power supply on/off.
 
-#### getPSUState
+**getPSUState**  
 Get the current on/off state of the PSU. Returns isPSUOn(boolean).
 
 
