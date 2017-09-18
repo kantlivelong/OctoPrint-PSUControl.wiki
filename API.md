@@ -1,6 +1,6 @@
 PSUControl uses the OctoPrint [SimpleAPIPlugin](http://docs.octoprint.org/en/master/plugins/mixins.html#simpleapiplugin) for API.
 
-## Available Commands
+## Available API Commands
 #### turnPSUOn
 Turn the power supply on.  
 
