@@ -1,1 +1,1 @@
-Welcome to the OctoPrint-PSUControl wiki!
+Welcome to the PSUControl wiki!  
