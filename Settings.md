@@ -34,7 +34,8 @@ Use GPIO on the Raspberry Pi. Useful if there are no usable GPIO pins on the pri
 
 * ***System Command***  
 Executes a system command on the OctoPrint server. Command should provide a valid return code.  
-0 = On, 1 = Off
+0 = On, 1 = Off  
+**Note**: *Commands on \*nix systems will be executed within the **sh** interpreter.*
 
 ## Power On Options
 **Automatically turn PSU ON**  
