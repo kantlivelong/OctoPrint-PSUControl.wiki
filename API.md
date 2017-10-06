@@ -1,4 +1,4 @@
-PSUControl uses the OctoPrint [SimpleAPIPlugin](http://docs.octoprint.org/en/master/plugins/mixins.html#simpleapiplugin) for API.
+PSUControl uses the OctoPrint [SimpleAPIPlugin](http://docs.octoprint.org/en/master/plugins/mixins.html#simpleapiplugin) mixin for API.
 
 ## Available API Commands
 **turnPSUOn**  
