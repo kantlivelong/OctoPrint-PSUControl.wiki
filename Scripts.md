@@ -1,12 +1,12 @@
 ## TPLink Smart Plug
-_[HERE]_
+Work in progress...
 
 #### On Command
-_[HERE]_
+`/PATH/TO/psucontrol_tplinksmartplug.py -t [PLUG_IP_ADDRESS] -c on`
 
 #### Off Command
-_[HERE]_
+`/PATH/TO/psucontrol_tplinksmartplug.py -t [PLUG_IP_ADDRESS] -c off`
 
 #### Sensing Command
-_[HERE]_
+`/PATH/TO/psucontrol_tplinksmartplug.py -t [PLUG_IP_ADDRESS] -c status`
 
