@@ -1,5 +1,3 @@
-_This is a work in progress._
-
 ## General  
 **GPIO Mode**  
 GPIO pins can be specified by either *BOARD* or *BCM*. See [What is the difference between BOARD and BCM for GPIO pin numbering?](https://raspberrypi.stackexchange.com/a/12967)
@@ -10,7 +8,7 @@ GPIO pins can be specified by either *BOARD* or *BCM*. See [What is the differen
 PSUControl can switch on your power supply using either:  
 
 * ***GPIO***  
-Use GPIO on the Raspberry Pi. Useful if there are no usable GPIO pins on the printer PCB and does not require firmware changes.
+Uses available GPIO pin on the Raspberry Pi. Useful if there are no usable GPIO pins on the printer PCB and does not require firmware changes.
 
 * ***G-Code***  
 Use the existing On/Off commands supported by the printers PCB and firmware.
@@ -30,7 +28,7 @@ Provides PSUControl with the current state of the power supply.
 Keeps track of the PSU on/off state internally based on the last action.
 
 * ***GPIO***  
-Use GPIO on the Raspberry Pi. Useful if there are no usable GPIO pins on the printer PCB and does not require firmware changes.
+Uses available GPIO pin on the Raspberry Pi. 
 
 * ***System Command***  
 Executes a system command on the OctoPrint server. Command should provide a valid return code.  
