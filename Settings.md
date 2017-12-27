@@ -10,12 +10,12 @@ PSUControl can switch on your power supply using either:
 * ***GPIO***  
 Uses available GPIO pin on the Raspberry Pi. Useful if there are no usable GPIO pins on the printer PCB and does not require firmware changes.
 
-* ***G-Code***  
+* ***G-Code Command***  
 Use the existing On/Off commands supported by the printers PCB and firmware.
 
-* ***System***  
+* ***System Command***  
 Executes a system command on the OctoPrint server.
-  
+**Note**: *Commands on \*nix systems will be executed within the **sh** interpreter.*  
   
 **Enable switching with G-Code commands**  
 Adds On/Off commands via G-Code when using GPIO or System switching.
@@ -31,7 +31,7 @@ Keeps track of the PSU on/off state internally based on the last action.
 Uses available GPIO pin on the Raspberry Pi. 
 
 * ***System Command***  
-Executes a system command on the OctoPrint server. Command should provide a valid return code.  
+Executes a system command on the OctoPrint server. Command should provide a valid return exit code.  
 0 = On, 1 = Off  
 **Note**: *Commands on \*nix systems will be executed within the **sh** interpreter.*
 
