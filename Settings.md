@@ -14,7 +14,7 @@ Uses available GPIO pin on the Raspberry Pi. Useful if there are no usable GPIO 
 Use the existing On/Off commands supported by the printers PCB and firmware.
 
 * ***System Command***  
-Executes a system command on the OctoPrint server.
+Executes a system command on the OctoPrint server.  
 **Note**: *Commands on \*nix systems will be executed within the **sh** interpreter.*  
   
 **Enable switching with G-Code commands**  
