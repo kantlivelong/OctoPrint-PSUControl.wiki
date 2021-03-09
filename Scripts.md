@@ -11,7 +11,7 @@ cd ~/.octoprint/tplink
 
 # Download the required script files
 wget "https://raw.githubusercontent.com/kantlivelong/OctoPrint-PSUControl/tplink/extra/scripts/tplink_smartplug/tplink-smartplug_wrapper.sh"
-wget "https://raw.githubusercontent.com/softScheck/tplink-smartplug/master/tplink-smartplug.py"
+wget "https://raw.githubusercontent.com/softScheck/tplink-smartplug/master/tplink_smartplug.py"
 
 # Set the execute bit on the scripts
 chmod +x tplink-smartplug_wrapper.sh
