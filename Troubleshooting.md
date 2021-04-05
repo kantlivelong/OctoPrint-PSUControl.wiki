@@ -6,4 +6,4 @@ Use *GPIO* or *System Command* **[Sensing](https://github.com/kantlivelong/OctoP
     See [Access GPIO pins without root. No access to /dev/mem. Try running as root!](https://raspberrypi.stackexchange.com/questions/40105/access-gpio-pins-without-root-no-access-to-dev-mem-try-running-as-root)
 
 - **Not installing / working on Raspberry Pi 64-bit distributions**  
-    RPi.GPIO currently(04/05/21) does not support 64-bit yet.
+    RPi.GPIO currently(04/05/21) does not support 64-bit installations and will fail during install.
