@@ -51,5 +51,5 @@ Returns: `bool`
 Notes: Report the current power supply state.
 
 ### Registering with PSU Control
-Sub plugins should register using the [register_plugins](https://github.com/kantlivelong/OctoPrint-PSUControl/wiki/_new#helpers) helper during [on_startup](https://docs.octoprint.org/en/master/plugins/mixins.html#octoprint.plugin.StartupPlugin.on_startup). 
+Sub plugins should register using the [register_plugins](https://github.com/kantlivelong/OctoPrint-PSUControl/wiki/Developers#helpers) helper during [on_startup](https://docs.octoprint.org/en/master/plugins/mixins.html#octoprint.plugin.StartupPlugin.on_startup). 
 
