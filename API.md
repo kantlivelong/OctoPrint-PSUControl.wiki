@@ -30,3 +30,7 @@ curl -s -H "Content-Type: application/json" -H "X-Api-Key: YOUR_API_KEY" -X POST
 `
 curl -s -H "Content-Type: application/json" -H "X-Api-Key: YOUR_API_KEY" -X POST -d '{ "command":"getPSUState" }' http://YOUR_OCTOPRINT_SERVER/api/plugin/psucontrol
 `
+
+`
+curl -s -H "X-Api-Key: YOUR_API_KEY" -X GET http://YOUR_OCTOPRINT_SERVER/api/plugin/psucontrol
+`
