@@ -2,10 +2,7 @@
 **Show warning dialog when powering off via toggle button.**  
 Self explanatory.
 
-**GPIO Mode**  _(Removed in v1.0.0)_  
-GPIO pins can be specified by either *BOARD* or *BCM*. See [What is the difference between BOARD and BCM for GPIO pin numbering?](https://raspberrypi.stackexchange.com/a/12967)
-
-**GPIO Device**  _(Added in v1.0.0)_  
+**GPIO Device** 
 Specify which GPIO device to use when using GPIO for either switching or sensing. Raspberry Pi's will generally use `/dev/gpiochip0`
 
 ## Switching
