@@ -15,18 +15,22 @@ Get the current on/off state of the PSU. Returns isPSUOn(boolean).
 
 
 ## cURL Examples
+**turnPSUOn**  
 `
 curl -s -H "Content-Type: application/json" -H "X-Api-Key: YOUR_API_KEY" -X POST -d '{ "command":"turnPSUOn" }' http://YOUR_OCTOPRINT_SERVER/api/plugin/psucontrol
 `
   
+**turnPSUOff**  
 `
 curl -s -H "Content-Type: application/json" -H "X-Api-Key: YOUR_API_KEY" -X POST -d '{ "command":"turnPSUOff" }' http://YOUR_OCTOPRINT_SERVER/api/plugin/psucontrol
 `
   
+**togglePSU**  
 `
 curl -s -H "Content-Type: application/json" -H "X-Api-Key: YOUR_API_KEY" -X POST -d '{ "command":"togglePSU" }' http://YOUR_OCTOPRINT_SERVER/api/plugin/psucontrol
 `
   
+**getPSUState**  
 `
 curl -s -H "Content-Type: application/json" -H "X-Api-Key: YOUR_API_KEY" -X POST -d '{ "command":"getPSUState" }' http://YOUR_OCTOPRINT_SERVER/api/plugin/psucontrol
 `
