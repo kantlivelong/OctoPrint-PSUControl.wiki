@@ -26,16 +26,6 @@ Payload:
 Sub plugins can be created to provide additional switching and/or sensing methods in PSU Control. A sub plugin is just another OctoPrint plugin that has registered with PSU Control. A drop in single file example can be found [here](https://github.com/kantlivelong/OctoPrint-PSUControl/blob/master/extra/psucontrol_subpluginexample.py).
 
 ### Methods
-- **setup**(_*args_, _**kwargs_)  
-Returns: `None`  
-Notes: Called if the plugin is selected for either switching or sensing. Should perform any device setup here.
-
-
-- **cleanup**(_*args_, _**kwargs_)  
-Returns: `None`  
-Notes: Called if the plugin has been de-selected for either switching or sensing. Should perform any device cleanup here.
-
-
 - **turn_psu_on**()  
 Returns: `None`  
 Notes: Turn the power supply on.
