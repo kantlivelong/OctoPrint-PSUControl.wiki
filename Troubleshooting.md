@@ -11,7 +11,7 @@ Use *GPIO* or *System Command* **[Sensing](https://github.com/kantlivelong/OctoP
     > RPi.GPIO currently(04/05/21) does not support 64-bit installations and will fail during install.
 
 - **GPIO Sensing not working right and `octoprint.plugins.psucontrol - ERROR - [Errno None] Line bias configuration not supported by kernel version x.xx` appears in the log file.**  
-    > Linux Kernel version 5.5 or greater is required for internal pull up/down support.
+    > Linux Kernel version 5.5 or greater is required for internal pull up/down support. Upgrade to kernel 5.5+ or use [PSUControl-RPiGPIO](https://github.com/kantlivelong/OctoPrint-PSUControl-RPiGPIO)
 
 ## How To Provide Logs
 Logs are a critical part of solving bugs. Below are the steps for gathering and providing useful logs.
