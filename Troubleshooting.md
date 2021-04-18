@@ -10,6 +10,9 @@ Use *GPIO* or *System Command* **[Sensing](https://github.com/kantlivelong/OctoP
 - **Not installing / working on Raspberry Pi 64-bit distributions**  
     RPi.GPIO currently(04/05/21) does not support 64-bit installations and will fail during install.
 
+- GPIO Sensing not working right and `octoprint.plugins.psucontrol - ERROR - [Errno None] Line bias configuration not supported by kernel version x.xx` appears in the log file. 
+    Linux Kernel version 5.5 or greater is required for internal pull up/down support.
+
 ## How To Provide Logs
 Logs are a critical part of solving bugs. Below are the steps for gathering and providing useful logs.
 1. In OctoPrint, go to **Settings** -> **Logging** -> **Logging Levels**.
