@@ -7,13 +7,13 @@ Returns: `None`
 
 - **turn_psu_off**()  
 Returns: `None`
-<!--
+
 - **register_plugin**(_implementation_)  
 Parameters:  
 `implementation` - The instance of the calling class object.  
 Returns: `None`  
 Notes: See [Developers -> Sub Plugin](https://github.com/kantlivelong/OctoPrint-PSUControl/wiki/Developers#sub-plugin)  
--->
+
 
 ## Events
 `PLUGIN_PSUCONTROL_PSU_STATE_CHANGED`  
@@ -21,7 +21,7 @@ Notes: See [Developers -> Sub Plugin](https://github.com/kantlivelong/OctoPrint-
 Payload:
 - `isPSUOn` _(bool)_
 
-<!--
+
 ## Sub Plugin
 Sub plugins can be created to provide additional switching and/or sensing methods in PSU Control. A sub plugin is just another OctoPrint plugin that has registered with PSU Control. A drop in single file example can be found [here](https://github.com/kantlivelong/OctoPrint-PSUControl/blob/master/extra/psucontrol_subpluginexample.py).
 
@@ -42,4 +42,4 @@ Notes: Report the current power supply state.
 
 ### Registering with PSU Control
 Sub plugins should register using the [register_plugins](https://github.com/kantlivelong/OctoPrint-PSUControl/wiki/Developers#helpers) helper during [on_startup](https://docs.octoprint.org/en/master/plugins/mixins.html#octoprint.plugin.StartupPlugin.on_startup). 
--->
+
