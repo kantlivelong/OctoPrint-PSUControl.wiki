@@ -20,7 +20,7 @@ Use *GPIO* or *System Command* **[Sensing](https://github.com/kantlivelong/OctoP
 ## How To Provide Logs
 Logs are a critical part of solving bugs. Below are the steps for gathering and providing useful logs.
 1. In OctoPrint, go to **Settings** -> **Logging** -> **Logging Levels**.
-2. Ensure that **octoprint.plugins.psucontrol** is listed and set to **DEBUG**. If you are using a sub-plugin for Switching or Sensing be sure to enable DEBUG logging for that as well. Sub-plugins are generally prefixed with **octoprint.plugins.psucontrol_** ( Example:  octoprint.plugins.psucontrol_rpigpio ). If you are not using any sub-plugins but have them installed be sure that they are disabled or uninstalled.
+2. Ensure that **octoprint.plugins.psucontrol** is listed and set to **DEBUG**. If you are using a sub-plugin for Switching or Sensing be sure to enable DEBUG logging for that as well. Sub-plugins are generally prefixed with **octoprint.plugins.psucontrol** ( Example:  octoprint.plugins.psucontrol_rpigpio ). If you are not using any sub-plugins but have them installed be sure that they are disabled or uninstalled.
 3. Serial logging may also be helpful depending on the issue. _You may skip this step if desired but be ready to provide this starting from step 1 should it be requested._  
 To enable go to **Settings** -> **Serial Connection** -> **Serial Logging**. From there you can check **Log communication to serial.log**. 
 4. Restart OctoPrint
