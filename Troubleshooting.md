@@ -18,6 +18,8 @@ Use *GPIO* or *System Command* **[Sensing](https://github.com/kantlivelong/OctoP
 
 - **OSError: [Errno 16] Device or resource busy / Exception while setting up GPIO pin**
     > Ensure that the configured device/pin are not already in use. You can confirm this by running `gpioinfo gpiochip#` - See [#188](https://github.com/kantlivelong/OctoPrint-PSUControl/issues/188)
+  
+  
 ## How To Provide Logs
 Logs are a critical part of solving bugs. Below are the steps for gathering and providing useful logs.
 1. In OctoPrint, go to **Settings** -> **Logging** -> **Logging Levels**.
