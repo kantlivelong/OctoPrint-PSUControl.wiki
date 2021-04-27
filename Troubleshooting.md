@@ -13,10 +13,11 @@ Use *GPIO* or *System Command* **[Sensing](https://github.com/kantlivelong/OctoP
 - **GPIO Sensing not working right and `octoprint.plugins.psucontrol - ERROR - [Errno None] Line bias configuration not supported by kernel version x.xx` appears in the log file.**  
     > Linux Kernel version 5.5 or greater is required for internal pull up/down support. Upgrade to kernel 5.5+ or use [PSUControl-RPiGPIO](https://github.com/kantlivelong/OctoPrint-PSUControl-RPiGPIO) if on a Raspberry Pi.
 
-
 - **GPIO Switching and Sensing using the same pin number does not work.**
     > Currently there is no way to treat an output as an input. This worked in previous version (<1.0.0) of PSU Control due to a bug which overwrote a sense pin as a switching pin. Support may be added at a later date but until then you can either use **Internal** sensing or use [PSUControl-RPiGPIO](https://github.com/kantlivelong/OctoPrint-PSUControl-RPiGPIO) if on a Raspberry Pi.
 
+- **OSError: [Errno 16] Device or resource busy / Exception while setting up GPIO pin**
+    > Ensure that the configured device/pin are not already in use. You can confirm this by running `gpioinfo gpiochip#` - See #188
 ## How To Provide Logs
 Logs are a critical part of solving bugs. Below are the steps for gathering and providing useful logs.
 1. In OctoPrint, go to **Settings** -> **Logging** -> **Logging Levels**.
