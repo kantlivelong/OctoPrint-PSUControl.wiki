@@ -52,7 +52,7 @@ Defined how often to check if the PSU is on or off.
 Turn the power supply on whenever a printer command within the **Trigger Commands** list is executed.
 
 **Post On Delay**  
-Wait *x* seconds after turning the power supply on before executing the next printer command.  
+Wait *x* seconds after turning the power supply on before executing the next printer command. If "connect when powered on' is enabled this delay is before connecting.  
 
 **Connect when powered on.**  
 Tells OctoPrint to connect to the last used device after turning power on.  
