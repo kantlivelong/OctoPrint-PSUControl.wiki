@@ -3,15 +3,15 @@
 - **The power indicator is out of sync with the power supply state.**  
     > There are a handful of factors that play into this when using *Internal* **[Sensing](https://github.com/kantlivelong/OctoPrint-PSUControl/wiki/Settings#sensing)**.  
 Use *GPIO* or *System Command* **[Sensing](https://github.com/kantlivelong/OctoPrint-PSUControl/wiki/Settings#sensing)** for the best experience.
- 
-- **"No access to /dev/mem. Try running as root!"**  
-    > See [Access GPIO pins without root. No access to /dev/mem. Try running as root!](https://raspberrypi.stackexchange.com/questions/40105/access-gpio-pins-without-root-no-access-to-dev-mem-try-running-as-root)
 
 - **Not installing / working on Raspberry Pi 64-bit distributions**  
     > RPi.GPIO currently(04/05/21) does not support 64-bit installations and will fail during install.
 
-- **GPIO Sensing not working right and `octoprint.plugins.psucontrol - ERROR - [Errno None] Line bias configuration not supported by kernel version x.xx` appears in the log file.**  
-    > Linux Kernel version 5.5 or greater is required for internal pull up/down support. Upgrade to kernel 5.5+ or use [PSUControl-RPiGPIO](https://github.com/kantlivelong/OctoPrint-PSUControl-RPiGPIO) if on a Raspberry Pi.
+- **GPIO Sensing not working right and `octoprint.plugins.psucontrol - ERROR - [Errno None] Line bias configuration not supported by Kernel version x.xx` appears in the log file.** 
+<!--
+- **Linux Kernel 5.5 or greater required for input bias support.**
+-->
+    > Linux Kernel version 5.5 or greater is required for internal pull up/down support. Upgrade to Kernel 5.5+ or use [PSUControl-RPiGPIO](https://github.com/kantlivelong/OctoPrint-PSUControl-RPiGPIO) if on a Raspberry Pi.
 
 - **GPIO Switching and Sensing using the same pin number does not work.**
     > Currently there is no way to treat an output as an input. This worked in previous version (<1.0.0) of PSU Control due to a bug which overwrote a sense pin as a switching pin. Support may be added at a later date but until then you can either use **Internal** sensing or use [PSUControl-RPiGPIO](https://github.com/kantlivelong/OctoPrint-PSUControl-RPiGPIO) if on a Raspberry Pi.
