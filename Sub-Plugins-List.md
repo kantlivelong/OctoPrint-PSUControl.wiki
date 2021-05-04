@@ -12,3 +12,6 @@ Be the first! Open a ticket to get listed.
 | Name | Description | Plugin Repo Link |
 | :--- | :---------- | :--------------: |
 -->
+
+## OctoPrint Plugin Repo
+[Here](https://plugins.octoprint.org/by_tag/#tag-psucontrol)
