@@ -5,7 +5,7 @@
 Use *GPIO* or *System Command* **[Sensing](https://github.com/kantlivelong/OctoPrint-PSUControl/wiki/Settings#sensing)** for the best experience.
 
 - **GPIO Sensing not working right and `octoprint.plugins.psucontrol - ERROR - [Errno None] Line bias configuration not supported by Kernel version x.xx` appears in the log file.** 
-    > Linux Kernel version 5.5 or greater is required for internal pull up/down support. Upgrade to Kernel 5.5+ or use [PSUControl-RPiGPIO](https://github.com/kantlivelong/OctoPrint-PSUControl-RPiGPIO) if on a Raspberry Pi.
+    > Linux Kernel version 5.5 or greater is required for input bias (pull up/down) support. Upgrade to Kernel 5.5+ or use [PSUControl-RPiGPIO](https://github.com/kantlivelong/OctoPrint-PSUControl-RPiGPIO) if on a Raspberry Pi.
 
 - **GPIO Switching and Sensing using the same pin number does not work.**
     > Currently there is no way to treat an output as an input. This worked in previous version (<1.0.0) of PSU Control due to a bug which overwrote a sense pin as a switching pin. Support may be added at a later date but until then you can either use **Internal** sensing or use [PSUControl-RPiGPIO](https://github.com/kantlivelong/OctoPrint-PSUControl-RPiGPIO) if on a Raspberry Pi.
