@@ -11,6 +11,7 @@ Use *GPIO* or *System Command* **[Sensing](https://github.com/kantlivelong/OctoP
 <!--
 - **Linux Kernel 5.5 or greater required for input bias support.**
 -->
+
     > Linux Kernel version 5.5 or greater is required for internal pull up/down support. Upgrade to Kernel 5.5+ or use [PSUControl-RPiGPIO](https://github.com/kantlivelong/OctoPrint-PSUControl-RPiGPIO) if on a Raspberry Pi.
 
 - **GPIO Switching and Sensing using the same pin number does not work.**
