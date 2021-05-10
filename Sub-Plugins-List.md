@@ -7,4 +7,4 @@
 | PSU Control - Tasmota  | Adds support for Tasmota Smart Plugs  | [Plugin Repo](https://plugins.octoprint.org/plugins/psucontrol_tasmota) \| [Source](https://github.com/kantlivelong/OctoPrint-PSUControl-Tasmota) |
 
 ## OctoPrint Plugin Repo
-[Plugins tagged with 'psucontrol_subplugin'](https://plugins.octoprint.org/by_tag/#tag-psucontrol_subplugin)
+[Plugins tagged with 'psucontrol_subplugin'](https://plugins.octoprint.org/by_tag/#tag-psucontrol-subplugin)
