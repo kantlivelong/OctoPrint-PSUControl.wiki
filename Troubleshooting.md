@@ -14,6 +14,10 @@ Use *GPIO* or *System Command* **[Sensing](https://github.com/kantlivelong/OctoP
     > Ensure that the configured device/pin are not already in use. You can confirm this by running `gpioinfo gpiochip#` - See [#188](https://github.com/kantlivelong/OctoPrint-PSUControl/issues/188)
   
   
+## Common Issues
+- **My relay isn't working, is stuck on or off, or behaved erradically.**  
+    > Make sure you are using a 3.3V logic level relay or a 5V logic level relay that will work with 3.3V logic levels. Some 5V logic level relays can be modified to support 3.3V logic levels.
+  
 ## How To Provide Logs
 Logs are a critical part of solving bugs. Below are the steps for gathering and providing useful logs.
 1. In OctoPrint, go to **Settings** -> **Logging** -> **Logging Levels**.
